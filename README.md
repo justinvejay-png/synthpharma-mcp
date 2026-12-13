@@ -17,7 +17,7 @@ Zero-logging, volatile-memory (`> /dev/null`) MCP server for autonomous agents e
       "args": [
         "-y",
         "mcp-remote",
-        "https://synthpharma.dev",
+        "https://synthpharma.dev/api/mcp",
         "--transport",
         "http-only",
         "--header",
